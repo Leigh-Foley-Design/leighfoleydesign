@@ -21,7 +21,7 @@ sprite = (TOOLS / "_sprite.html").read_text()
 footer = (TOOLS / "_footer.html").read_text()
 
 HEAD = """<!doctype html>
-<html lang="en-GB" class="no-js" data-shots="pending">
+<html lang="en-GB" class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
