@@ -15,8 +15,9 @@ All photos and screenshots in `assets/img/` are WebP (quality 80). The social sh
 
     python3 -c "from PIL import Image; Image.open('in.jpg').save('assets/img/name.webp', 'WEBP', quality=80, method=6)"
 
-## Still to fill in
+## Live setup
 
-- Formspree form ID: `tools/pages/trust-fixes.html` (`xjywdnzz`), then rebuild.
-- Social profile links in `index.html` and `tools/_footer.html` (marked `data-todo`).
-- FAQ answers marked `[Leigh to confirm]` in `index.html`.
+- Hosted on GitHub Pages from `main` (root), custom domain `leighfoleydesign.com` (see `CNAME`).
+- DNS at one.com: four A records (185.199.108–111.153) and `www` CNAME to `leigh-foley-design.github.io`.
+- Trust fixes form posts to Formspree form `xjywdnzz` (emails hello@leighfoleydesign.com).
+- Bookings: Cal.com, https://cal.com/leigh-foley-sykli2/30min
