@@ -1030,9 +1030,7 @@ a.work-card:hover > img { transform: scale(1.03); }
 }
 
 /* =========================================================
-   Launch fallback while product screenshots are pending.
-   Hides the IVF before/after comparisons until those images are in.
-   Remove data-pending="ivf-shots" from ivf-matters.html and trust-fixes.html once they are.
+   Utility: add data-pending to any section to hide it until its content is ready.
    ========================================================= */
 .case-hero-panel .fallback-photo { display: none; }
 [data-pending] { display: none !important; }

@@ -18,7 +18,6 @@ Files in `assets/img/` marked PLACEHOLDER need replacing with real exports (same
 | akkermy-home-desktop.jpg | Full-page Akkermy homepage capture, desktop | 2200 px wide (2×) |
 | akkermy-home-mobile.jpg | Akkermy homepage, mobile, top of page | 780 × 1688 |
 | ivf-home-desktop.jpg / ivf-home-mobile.jpg | IVF Matters homepage, desktop + mobile | 2000 wide / 780 × 1688 |
-| ivf-before.png / ivf-after.png | Success-rates chart before, stat cards after | 1184 × 800 |
 | og.jpg | Social share image | 1200 × 630 |
 
 Already real: `headshot.jpg`, `card-desavery.jpg`, `card-akkermy.jpg`, `akkermy-beach.jpg`, `akkermy-customer.jpg`, `card-ivf.jpg`, `card-clearjar.jpg`, `ivf-hero-original.jpg`, `logo.svg`, `shopify.svg`.
