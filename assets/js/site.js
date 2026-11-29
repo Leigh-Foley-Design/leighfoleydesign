@@ -181,7 +181,10 @@
       try {
         sessionStorage.setItem("tf", JSON.stringify({ name: $("#tf-name").value.trim(), email: $("#tf-email").value.trim() }));
       } catch (err) { /* storage can be blocked; the thanks page has a generic fallback */ }
-      fetch(tfForm.action, { method: "POST", body: new FormData(tfForm), headers: { Accept: "application/json" } })
+      var fd = new FormData(tfForm);
+      // Clear subject line in Leigh's inbox (Formspree reads _subject)
+      fd.append("_subject", "New trust fixes request: " + $("#store-url").value.trim());
+      fetch(tfForm.action, { method: "POST", body: fd, headers: { Accept: "application/json" } })
         .then(function (r) {
           if (!r.ok) throw new Error("Bad response");
           window.location.href = "/trust-fixes/thanks/";
@@ -203,7 +206,13 @@
     var d = new Date(), added = 0;
     while (added < 5) { d.setDate(d.getDate() + 1); if (d.getDay() !== 0 && d.getDay() !== 6) added++; }
     var dateStr = d.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" });
-    if (data && data.name) thanksName.textContent = "Thanks, " + data.name + ".";
+    // Tidy names typed all in capitals or all in lower case ("LEIGH", "leigh" -> "Leigh").
+    // Mixed case ("McDonald", "Anne-Marie") is left exactly as typed.
+    var tidyName = function (n) {
+      if (n !== n.toUpperCase() && n !== n.toLowerCase()) return n;
+      return n.toLowerCase().replace(/(^|[\s\-'’])(\S)/g, function (m, sep, ch) { return sep + ch.toUpperCase(); });
+    };
+    if (data && data.name) thanksName.textContent = "Thanks, " + tidyName(data.name) + ".";
     var line = $(".js-thanks-line");
     if (line) {
       line.textContent = "I'll send your 5-minute video and 2 designs to " + (data && data.email ? data.email : "your inbox") +
