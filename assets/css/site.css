@@ -289,6 +289,7 @@ body.menu-open { overflow: hidden; }
 }
 .work-card > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
 a.work-card:hover > img { transform: scale(1.03); }
+a.work-card:hover .circle { transform: scale(1.06); background: rgba(255,255,255,.28); }
 .work-card .label {
   position: absolute; left: 24px; top: 24px; padding: 7px 12px; border-radius: 999px;
   background: rgba(36,36,31,.38); border: 1px solid rgba(255,255,255,.14);
