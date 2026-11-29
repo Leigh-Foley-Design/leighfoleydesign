@@ -386,7 +386,7 @@ a.work-card:hover > img { transform: scale(1.03); }
 }
 .phone .screen { width: 100%; height: 100%; border-radius: 25.6px; overflow: hidden; background: var(--off-white); }
 .phone .screen img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
-.step-label {
+.step-label { white-space: nowrap;
   display: inline-flex; align-items: center; gap: 10px; padding: 8px 14px; border-radius: 999px;
   background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.12);
   font-size: 12px; font-weight: 500; color: rgba(255,255,255,.85);
@@ -1024,4 +1024,26 @@ a.work-card:hover > img { transform: scale(1.03); }
   .legal-toc ol a { padding: 11px 0; font-size: 15px; }
   .legal-text h2 { font-size: 20px; }
   .legal-text p, .dash li { font-size: 16px; }
+}
+
+/* =========================================================
+   Launch fallback while product screenshots are pending.
+   Remove data-shots="pending" from <html> once the screenshots are in.
+   ========================================================= */
+[data-shots="pending"] .hero-media .backdrop { filter: none; inset: 0; transform: none; background-position: 50% 45%; }
+[data-shots="pending"] .hero-media .fade { background: linear-gradient(180deg, rgba(36,35,31,0) 60%, rgba(36,35,31,.35) 100%); }
+[data-shots="pending"] .hero-media .browser,
+[data-shots="pending"] .hero-media .hero-phone { display: none !important; }
+[data-shots="pending"] .process-panel .phone { padding: 0; border: 0; border-radius: 24px; box-shadow: none; }
+[data-shots="pending"] .process-panel .stage { width: 100%; height: 100%; position: absolute; inset: 0; }
+[data-shots="pending"] .process-panel .phone .screen { border-radius: 0; }
+[data-shots="pending"] .process-panel .step-label { position: absolute; bottom: 24px; left: 50%; transform: translateX(-50%); background: rgba(36,35,31,.55); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+[data-shots="pending"] .case-hero-panel .browser,
+[data-shots="pending"] .case-hero-panel .device-phone { display: none; }
+[data-shots="pending"] .case-hero-panel .fallback-photo { display: block; }
+.case-hero-panel .fallback-photo { display: none; position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+[data-shots="pending"] .before-after,
+[data-shots="pending"] .tf-example { display: none; }
+@media (max-width: 760px) {
+  [data-shots="pending"] .process-panel { position: relative; height: 420px; padding: 0; }
 }
