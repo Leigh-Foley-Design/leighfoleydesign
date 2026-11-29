@@ -17,6 +17,6 @@ All photos and screenshots in `assets/img/` are WebP (quality 80). The social sh
 
 ## Still to fill in
 
-- Formspree form ID: `tools/pages/trust-fixes.html` (`YOUR_FORM_ID`), then rebuild.
+- Formspree form ID: `tools/pages/trust-fixes.html` (`xjywdnzz`), then rebuild.
 - Social profile links in `index.html` and `tools/_footer.html` (marked `data-todo`).
 - FAQ answers marked `[Leigh to confirm]` in `index.html`.
