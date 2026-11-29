@@ -959,6 +959,7 @@ a.work-card:hover > img { transform: scale(1.03); }
 .nf { display: grid; grid-template-columns: 1fr 440px; gap: 96px; align-items: center; padding: 120px var(--gutter) 128px; }
 .nf-copy { display: flex; flex-direction: column; gap: 28px; align-items: flex-start; }
 .nf-copy .message-actions { justify-content: flex-start; }
+.nf-copy .lede { max-width: 560px; }
 .sold-out { background: var(--beige); border-radius: 24px; padding: 16px 16px 24px; display: flex; flex-direction: column; gap: 14px; }
 .so-img { position: relative; height: 380px; border-radius: 16px; background: var(--off-white); display: flex; align-items: center; justify-content: center; }
 .so-404 { font-size: 160px; line-height: 1; letter-spacing: -0.04em; color: #d9d5cf; }
