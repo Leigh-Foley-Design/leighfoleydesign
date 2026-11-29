@@ -15,6 +15,7 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preload" href="/assets/img/akkermy-beach-blur.webp" as="image" fetchpriority="high">
 <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/site.css">
 <script>document.documentElement.classList.remove('no-js')</script>
@@ -91,14 +92,14 @@
     </div>
 
     <div class="hero-media" id="hero-media">
-      <div class="backdrop" style="background-image:url('/assets/img/akkermy-beach.webp')" aria-hidden="true"></div>
+      <div class="backdrop" style="background-image:url('/assets/img/akkermy-beach-blur.webp')" aria-hidden="true"></div>
       <div class="fade" aria-hidden="true"></div>
       <div class="browser" aria-hidden="true">
         <div class="browser-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">akkermy.com</span></div>
-        <div class="browser-screen"><img class="js-browser-scroll" src="/assets/img/akkermy-home-desktop.webp" alt="" width="2200" height="1397"></div>
+        <div class="browser-screen"><img class="js-browser-scroll" src="/assets/img/akkermy-home-desktop.webp" alt="" width="2200" height="1397" loading="lazy"></div>
       </div>
       <div class="hero-phone phone" aria-hidden="true">
-        <div class="screen"><img src="/assets/img/akkermy-home-mobile.webp" alt="" width="780" height="1632"></div>
+        <div class="screen"><img src="/assets/img/akkermy-home-mobile.webp" srcset="/assets/img/akkermy-home-mobile-sm.webp 440w, /assets/img/akkermy-home-mobile.webp 780w" sizes="220px" alt="" width="780" height="1632" fetchpriority="high"></div>
       </div>
       <a class="featured-card" href="/work/akkermy/">
         <span class="thumb"><img src="/assets/img/akkermy-jar.webp" alt="" width="240" height="240"></span>
@@ -128,15 +129,15 @@
     </div>
     <div class="work-track js-track" tabindex="0" aria-label="Projects">
       <a class="work-card" href="/work/akkermy/">
-        <img src="/assets/img/card-akkermy-work.webp" alt="Woman on a beach at sunset, arms outstretched" width="920" height="1160" loading="lazy">
-        <span class="label">Featured</span>
+        <img src="/assets/img/card-akkermy-work.webp" srcset="/assets/img/card-akkermy-work-sm.webp 600w, /assets/img/card-akkermy-work.webp 920w" sizes="(max-width: 760px) 300px, 460px" alt="Woman on a beach at sunset, arms outstretched" width="920" height="1160" loading="lazy">
+        <span class="label">Strategy, design + build</span>
         <span class="glass">
           <span><h3>Akkermy</h3><p>Women's gut health, designed for a customer who reads the&nbsp;label.</p></span>
           <span class="circle circle-40 circle-glass" aria-hidden="true"><i class="i-plus"></i></span>
         </span>
       </a>
       <a class="work-card" href="/work/ivf-matters/">
-        <img src="/assets/img/card-ivf-work.webp" alt="Mother sitting on a rug with her laughing baby" width="920" height="1160" loading="lazy">
+        <img src="/assets/img/card-ivf-work.webp" srcset="/assets/img/card-ivf-work-sm.webp 600w, /assets/img/card-ivf-work.webp 920w" sizes="(max-width: 760px) 300px, 460px" alt="Mother sitting on a rug with her laughing baby" width="920" height="1160" loading="lazy">
         <span class="label">CRO audit + design</span>
         <span class="glass">
           <span><h3>IVF Matters</h3><p>A private fertility clinic, made to feel warm and&nbsp;human.</p></span>
@@ -144,12 +145,12 @@
         </span>
       </a>
       <div class="work-card">
-        <img src="/assets/img/card-desavery.webp" alt="Close-up of serum dropped onto a cheek" width="1100" height="1096" loading="lazy" style="object-position:100% 50%">
+        <img src="/assets/img/card-desavery.webp" srcset="/assets/img/card-desavery-sm.webp 763w, /assets/img/card-desavery.webp 1100w" sizes="(max-width: 760px) 300px, 460px" alt="Close-up of serum dropped onto a cheek" width="1100" height="1096" loading="lazy" style="object-position:100% 50%">
         <span class="label">Design, build + art direction</span>
         <span class="glass"><span><h3>Desavery</h3><p>Vegan skincare, designed and built from discovery to&nbsp;launch.</p></span></span>
       </div>
       <div class="work-card">
-        <img src="/assets/img/card-clearjar.webp" alt="Tennis player running for a ball on a clay court" width="1400" height="931" loading="lazy" style="object-position:15% 50%">
+        <img src="/assets/img/card-clearjar.webp" srcset="/assets/img/card-clearjar-sm.webp 1143w, /assets/img/card-clearjar.webp 1400w" sizes="(max-width: 760px) 300px, 460px" alt="Tennis player running for a ball on a clay court" width="1400" height="931" loading="lazy" style="object-position:15% 50%">
         <span class="label">Discovery, design + build</span>
         <span class="glass"><span><h3>The Clear Jar</h3><p>An electrolyte drink with fibre, so the homepage teaches&nbsp;first.</p></span></span>
       </div>
@@ -236,7 +237,7 @@
       <div class="process-panel" aria-hidden="true">
         <div class="stage">
           <!-- Images for steps 01–03 to come. Until then every step shows the live store. -->
-          <div class="phone is-on" data-step="4"><div class="screen"><img src="/assets/img/akkermy-home-mobile.webp" alt="" width="780" height="1632" loading="lazy"></div></div>
+          <div class="phone is-on" data-step="4"><div class="screen"><img src="/assets/img/akkermy-home-mobile.webp" srcset="/assets/img/akkermy-home-mobile-sm.webp 440w, /assets/img/akkermy-home-mobile.webp 780w" sizes="220px" alt="" width="780" height="1632" loading="lazy"></div></div>
         </div>
         <span class="step-label"><span class="dots"><i></i><i></i><i></i><i class="is-on"></i></span> <span class="js-step-text">04 · Live: akkermy.com</span></span>
       </div>
@@ -415,7 +416,7 @@
         </nav>
         <div class="footer-brand-row">
           <a class="footer-logo" href="/" aria-label="Leigh Foley Design, home"><img src="/assets/img/logo.svg" alt="" width="179" height="52"></a>
-          <span class="footer-shopify"><img src="/assets/img/shopify.svg" alt="Shopify" width="154" height="44"></span>
+          <span class="footer-shopify"><img src="/assets/img/shopify.svg" alt="Shopify" width="154" height="44" loading="lazy"></span>
         </div>
       </div>
       <div class="footer-right">
@@ -424,7 +425,7 @@
           <a class="btn btn-accent js-book" href="https://cal.com/leigh-foley-sykli2/30min" target="_blank" rel="noopener">Book a call</a>
           <a class="text-link" style="font-size:15px" href="/trust-fixes/">Get 2 free trust fixes →</a>
         </div>
-        <span class="footer-shopify"><img src="/assets/img/shopify.svg" alt="Shopify" width="154" height="44"></span>
+        <span class="footer-shopify"><img src="/assets/img/shopify.svg" alt="Shopify" width="154" height="44" loading="lazy"></span>
       </div>
     </div>
     <div class="footer-legal">

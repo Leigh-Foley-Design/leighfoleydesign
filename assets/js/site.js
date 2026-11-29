@@ -275,10 +275,10 @@
   var ease = "power2.out";
 
   // Hero: a gentle settle on page load
-  var heroBits = $$(".hero-left, .hero-right, .case-header, .tf-copy, .tf-form, .message, .nf, .legal-header");
-  if (heroBits.length) gsap.from(heroBits, { y: 18, opacity: 0, duration: 0.8, ease: ease, stagger: 0.06, clearProps: "transform,opacity" });
+  // Hero text settles in with a CSS animation (see .hero-left etc. in site.css), so it starts at first paint
   var heroMedia = $(".hero-media, .case-hero-panel");
-  if (heroMedia) gsap.from(heroMedia, { y: 32, opacity: 0, duration: 1, ease: ease, delay: 0.25, clearProps: "transform,opacity" });
+  // Slide only (no fade), so the hero image counts as painted straight away (Largest Contentful Paint)
+  if (heroMedia) gsap.from(heroMedia, { y: 32, duration: 1, ease: ease, delay: 0.1, clearProps: "transform" });
 
   // Section headings and intro lines
   $$("main section h2").forEach(function (el) {

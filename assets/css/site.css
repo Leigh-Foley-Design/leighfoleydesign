@@ -1039,3 +1039,10 @@ a.work-card:hover > img { transform: scale(1.03); }
    ========================================================= */
 .case-hero-panel .fallback-photo { display: none; }
 [data-pending] { display: none !important; }
+
+/* Hero settle on load. In CSS rather than GSAP so it starts at first paint and doesn't hold back Largest Contentful Paint. */
+@keyframes settle { from { opacity: 0; transform: translateY(18px); } }
+@media (prefers-reduced-motion: no-preference) {
+  .hero-left, .case-header, .tf-copy, .message, .nf, .legal-header { animation: settle .8s cubic-bezier(.22,.61,.36,1) both; }
+  .hero-right, .tf-form { animation: settle .8s cubic-bezier(.22,.61,.36,1) .06s both; }
+}
