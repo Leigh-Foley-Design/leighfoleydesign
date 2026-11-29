@@ -34,7 +34,9 @@ HEAD = """<!doctype html>
 <meta property="og:url" content="https://leighfoleydesign.com{path}">
 <meta property="og:image" content="https://leighfoleydesign.com/assets/img/og.jpg">
 <meta name="theme-color" content="#fcfcfa">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/site.css">
 <script>document.documentElement.classList.remove('no-js')</script>
