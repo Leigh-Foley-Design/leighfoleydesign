@@ -9,18 +9,11 @@ Plain HTML, CSS and JavaScript with GSAP + ScrollTrigger. Hosted on GitHub Pages
   After editing one, run `python3 tools/build.py` from the repo root and commit the output.
 - Styles: `assets/css/site.css`. Interactions: `assets/js/site.js`.
 
-## Images to add before launch
+## Images
 
-Files in `assets/img/` marked PLACEHOLDER need replacing with real exports (same filename):
+All photos and screenshots in `assets/img/` are WebP (quality 80). The social share image stays `og.jpg` because some platforms won't preview WebP. To add a new image, convert it first, for example:
 
-| File | What it is | Suggested size |
-|---|---|---|
-| akkermy-home-desktop.jpg | Full-page Akkermy homepage capture, desktop | 2200 px wide (2×) |
-| akkermy-home-mobile.jpg | Akkermy homepage, mobile, top of page | 780 × 1688 |
-| ivf-home-desktop.jpg / ivf-home-mobile.jpg | IVF Matters homepage, desktop + mobile | 2000 wide / 780 × 1688 |
-| og.jpg | Social share image | 1200 × 630 |
-
-Already real: `headshot.jpg`, `card-desavery.jpg`, `card-akkermy.jpg`, `akkermy-beach.jpg`, `akkermy-customer.jpg`, `card-ivf.jpg`, `card-clearjar.jpg`, `ivf-hero-original.jpg`, `logo.svg`, `shopify.svg`.
+    python3 -c "from PIL import Image; Image.open('in.jpg').save('assets/img/name.webp', 'WEBP', quality=80, method=6)"
 
 ## Still to fill in
 
