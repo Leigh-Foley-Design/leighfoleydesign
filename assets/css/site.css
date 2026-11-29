@@ -737,6 +737,7 @@ a.work-card:hover > img { transform: scale(1.03); }
 .case-hero-panel .browser-bar .url { background: #fff; }
 .case-hero-panel .browser-screen { top: 36px; }
 .case-hero-panel .browser-screen img { width: 100%; height: auto; }
+.case-hero-panel.is-akkermy .browser { top: 100px; height: 668px; }
 .case-hero-panel .device-phone {
   position: absolute; left: 1030px; top: 129px; width: 264px; height: 550px; border-radius: 39px; padding: 9px;
   background: #24241f; box-shadow: 0 24px 60px rgba(26,18,10,.28);
