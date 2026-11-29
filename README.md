@@ -17,7 +17,6 @@ Files in `assets/img/` marked PLACEHOLDER need replacing with real exports (same
 |---|---|---|
 | akkermy-home-desktop.jpg | Full-page Akkermy homepage capture, desktop | 2200 px wide (2×) |
 | akkermy-home-mobile.jpg | Akkermy homepage, mobile, top of page | 780 × 1688 |
-| akkermy-jar.png | Akkermy jar, transparent background | 144 × 144 |
 | akkermy-before.jpg / akkermy-after.jpg | Old and new Akkermy hero | 1600 × 1000 |
 | ivf-home-desktop.jpg / ivf-home-mobile.jpg | IVF Matters homepage, desktop + mobile | 2000 wide / 780 × 1688 |
 | ivf-before.png / ivf-after.png | Success-rates chart before, stat cards after | 1184 × 800 |
