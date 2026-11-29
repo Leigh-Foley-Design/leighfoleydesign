@@ -203,7 +203,7 @@ body.menu-open { overflow: hidden; }
 .hero-left { display: flex; flex-direction: column; gap: 28px; max-width: 700px; }
 .hero-left { flex: none; }
 .hero-right { display: flex; flex-direction: column; gap: 28px; flex: 1 1 auto; min-width: 0; max-width: 696px; }
-.hero-right .lede { max-width: 580px; }
+.hero-right .lede { max-width: 580px; text-wrap: balance; }
 .url-field {
   display: flex; align-items: center; justify-content: space-between; gap: 12px;
   padding: 6px 6px 6px 24px; border-radius: 999px;
