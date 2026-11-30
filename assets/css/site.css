@@ -202,10 +202,10 @@ body.menu-open { overflow: hidden; }
 }
 .hero-left { display: flex; flex-direction: column; gap: 28px; max-width: 700px; }
 .hero-left { flex: none; }
-.hero-right { display: flex; flex-direction: column; gap: 28px; flex: 0 1 424px; min-width: 0; } /* fixed width, pushed to the right margin by space-between */
+.hero-right { display: flex; flex-direction: column; gap: 28px; flex: 0 1 466px; min-width: 0; } /* fixed width, pushed to the right margin by space-between */
 .hero-right .lede { max-width: 580px; text-wrap: balance; }
 .url-field {
-  display: flex; align-items: center; justify-content: space-between; gap: 12px; max-width: 424px;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; max-width: 466px;
   padding: 6px 6px 6px 24px; border-radius: 999px;
   background: var(--off-white); border: 1px solid var(--rule);
 }
