@@ -656,6 +656,9 @@ a.work-card:hover .circle { transform: scale(1.06); background: rgba(255,255,255
   .process h2 { margin-bottom: 40px; font-size: 32px; }
   .process-panel { position: static; height: auto; padding: 32px 0 24px; }
   .process-panel .stage { width: 180px; height: 375px; }
+  .process-panel { touch-action: pan-y; }
+  .step-label .dots i { position: relative; cursor: pointer; }
+  .step-label .dots i::after { content: ""; position: absolute; inset: -10px; } /* bigger tap area */
   .process-panel .stage > .canvas { width: min(320px, calc(100vw - 72px)); height: auto; bottom: auto; top: 50%; transform: translate(-50%, -50%); aspect-ratio: 960 / 940; border-radius: 14px; }
   .steps { gap: 28px; }
   .step-head { gap: 16px; padding-bottom: 12px; }

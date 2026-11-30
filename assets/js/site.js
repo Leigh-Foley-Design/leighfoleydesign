@@ -335,9 +335,12 @@
     };
     current = (stageItems.filter(function (el) { return el.classList.contains("is-on"); })[0] || {}).getAttribute ?
       stageItems.filter(function (el) { return el.classList.contains("is-on"); })[0].getAttribute("data-step") : null;
+    var isMobileProcess = window.matchMedia("(max-width: 760px)").matches;
+    if (isMobileProcess) setStep("1");
     steps.forEach(function (s) {
       var n = s.getAttribute("data-step");
-      ScrollTrigger.create({
+      // Desktop: panel is sticky and follows the step in view. Mobile: the panel isn't sticky, so swiping controls it instead.
+      if (!isMobileProcess) ScrollTrigger.create({
         trigger: s, start: "top 55%", end: "bottom 45%",
         onToggle: function (self) { if (self.isActive) setStep(n); }
       });
@@ -347,6 +350,26 @@
       s.addEventListener("focus", function () { setStep(n); });
       s.addEventListener("click", function () { setStep(n); });
     });
+
+    // Mobile: swipe the panel left/right to move between steps; dots are tappable too
+    var panel = $(".process-panel");
+    var order = stageItems.map(function (el) { return el.getAttribute("data-step"); }).sort();
+    var go = function (dir) {
+      var i = order.indexOf(current); if (i < 0) i = order.length - 1;
+      var j = Math.min(order.length - 1, Math.max(0, i + dir));
+      setStep(order[j]);
+    };
+    if (panel) {
+      var x0 = null, y0 = null;
+      panel.addEventListener("touchstart", function (e) { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+      panel.addEventListener("touchend", function (e) {
+        if (x0 === null) return;
+        var dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+        if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.2) go(dx < 0 ? 1 : -1);
+        x0 = y0 = null;
+      }, { passive: true });
+    }
+    dotsEls.forEach(function (d, i) { d.addEventListener("click", function () { setStep(String(i + 1)); }); });
   }
 
 })();
