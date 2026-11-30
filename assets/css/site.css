@@ -1050,3 +1050,6 @@ a.work-card:hover .circle { transform: scale(1.06); background: rgba(255,255,255
 
 /* Keep "See the 3-week Sprint →" together; it drops to the next line as one piece */
 .hero-note a { white-space: nowrap; }
+
+/* Line breaks that only apply on desktop */
+@media (max-width: 760px) { .br-desktop { display: none; } }
