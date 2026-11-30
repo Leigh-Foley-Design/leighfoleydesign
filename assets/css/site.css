@@ -78,7 +78,7 @@ h1, h2, h3 { font-weight: 400; text-wrap: balance; }
 /* ---------- Type ---------- */
 .eyebrow {
   font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase;
-  color: var(--muted); line-height: 1.55;
+  color: var(--muted); line-height: 1.55; text-wrap: balance;
 }
 .display { /* 76 hero */
   font-size: clamp(40px, 5.3vw, 76px); line-height: 1.1; letter-spacing: -0.04em;
