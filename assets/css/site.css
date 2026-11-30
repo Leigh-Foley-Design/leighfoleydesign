@@ -1047,3 +1047,6 @@ a.work-card:hover .circle { transform: scale(1.06); background: rgba(255,255,255
   .hero-left, .case-header, .tf-copy, .message, .nf, .legal-header { animation: settle .8s cubic-bezier(.22,.61,.36,1) both; }
   .hero-right, .tf-form { animation: settle .8s cubic-bezier(.22,.61,.36,1) .06s both; }
 }
+
+/* Keep "See the 3-week Sprint →" together; it drops to the next line as one piece */
+.hero-note a { white-space: nowrap; }
