@@ -139,6 +139,9 @@ h1, h2, h3 { font-weight: 400; text-wrap: balance; }
 .circle-light { background: var(--off-white); color: var(--black); }
 .circle-glass { background: rgba(255,255,255,.18); color: #fff; -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
 a.circle:hover, button.circle:hover { transform: scale(1.06); }
+/* Every arrow circle inside a link grows with the link (featured card, service cards, project cards) */
+a:hover .circle, a:focus-visible .circle { transform: scale(1.06); }
+button.circle:disabled:hover { transform: none; }
 .num {
   flex: none; display: inline-flex; align-items: center; justify-content: center;
   width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--rule);
