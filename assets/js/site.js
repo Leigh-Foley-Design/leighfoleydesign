@@ -322,19 +322,30 @@
   var labels = ["01 · Discovery call", "02 · Plan", "03 · Design", "04 · Live: akkermy.com"];
   if (steps.length && stageItems.length > 1) {
     var dotsEls = $$(".step-label .dots i");
+    var current = null;
+    var setStep = function (n) {
+      if (n === current) return;
+      // Only switch if this step has its own image
+      if (!stageItems.some(function (el) { return el.getAttribute("data-step") === n; })) return;
+      current = n;
+      stageItems.forEach(function (el) { el.classList.toggle("is-on", el.getAttribute("data-step") === n); });
+      dotsEls.forEach(function (d, i) { d.classList.toggle("is-on", String(i + 1) === n); });
+      if (stepText) stepText.textContent = labels[n - 1];
+      steps.forEach(function (st) { st.classList.toggle("is-active", st.getAttribute("data-step") === n); });
+    };
+    current = (stageItems.filter(function (el) { return el.classList.contains("is-on"); })[0] || {}).getAttribute ?
+      stageItems.filter(function (el) { return el.classList.contains("is-on"); })[0].getAttribute("data-step") : null;
     steps.forEach(function (s) {
+      var n = s.getAttribute("data-step");
       ScrollTrigger.create({
         trigger: s, start: "top 55%", end: "bottom 45%",
-        onToggle: function (self) {
-          if (!self.isActive) return;
-          var n = s.getAttribute("data-step");
-          // Only switch if this step has its own image (steps without one keep the last image)
-          if (stageItems.some(function (el) { return el.getAttribute("data-step") === n; }))
-          stageItems.forEach(function (el) { el.classList.toggle("is-on", el.getAttribute("data-step") === n); });
-          dotsEls.forEach(function (d, i) { d.classList.toggle("is-on", String(i + 1) === n); });
-          if (stepText) stepText.textContent = labels[n - 1];
-        }
+        onToggle: function (self) { if (self.isActive) setStep(n); }
       });
+      // Desktop: hovering a step shows its image; keyboard users get the same on focus
+      if (window.matchMedia("(hover: hover)").matches) s.addEventListener("mouseenter", function () { setStep(n); });
+      s.setAttribute("tabindex", "0");
+      s.addEventListener("focus", function () { setStep(n); });
+      s.addEventListener("click", function () { setStep(n); });
     });
   }
 
