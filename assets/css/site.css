@@ -383,15 +383,11 @@ a.work-card:hover .circle { transform: scale(1.06); background: rgba(255,255,255
 }
 .process-panel .stage { position: relative; width: 226px; height: 470px; }
 .process-panel .stage > * {
-  position: absolute; inset: 0; opacity: 0; scale: .96; translate: 0 14px;
-  /* outgoing: quick fade so the two shapes barely overlap */
-  transition: opacity .6s ease, scale .9s ease, translate .9s ease;
+  position: absolute; inset: 0; opacity: 0;
+  /* calm crossfade: old image fades out, new one fades in just after (no movement) */
+  transition: opacity .7s ease-in-out;
 }
-.process-panel .stage > .is-on {
-  opacity: 1; scale: 1; translate: 0 0;
-  /* incoming: starts just after the old one fades, eases into place */
-  transition: opacity 1s ease .35s, scale 1.4s cubic-bezier(.22,.61,.36,1) .25s, translate 1.4s cubic-bezier(.22,.61,.36,1) .25s;
-}
+.process-panel .stage > .is-on { opacity: 1; transition: opacity 1s ease-in-out .25s; }
 @media (prefers-reduced-motion: reduce) {
   .process-panel .stage > *, .process-panel .stage > .is-on { scale: 1; translate: 0 0; transition: opacity .3s ease; }
 }
