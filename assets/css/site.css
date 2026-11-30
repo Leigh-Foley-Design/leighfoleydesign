@@ -205,7 +205,7 @@ body.menu-open { overflow: hidden; }
 .hero-right { display: flex; flex-direction: column; gap: 28px; flex: 1 1 auto; min-width: 0; max-width: 696px; }
 .hero-right .lede { max-width: 580px; text-wrap: balance; }
 .url-field {
-  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; max-width: 424px;
   padding: 6px 6px 6px 24px; border-radius: 999px;
   background: var(--off-white); border: 1px solid var(--rule);
 }
@@ -586,7 +586,7 @@ a.work-card:hover .circle { transform: scale(1.06); background: rgba(255,255,255
   .display { font-size: 40px; }
   .hero-right { gap: 20px; }
   .hero-right .lede { font-size: 16px; }
-  .url-field { flex-direction: column; align-items: stretch; padding: 0; border: 0; background: none; gap: 12px; }
+  .url-field { flex-direction: column; align-items: stretch; padding: 0; border: 0; background: none; gap: 12px; max-width: none; }
   .url-field input { padding: 15px 20px; border: 1px solid var(--rule); border-radius: 999px; background: var(--off-white); }
   .url-field input:focus { border-color: var(--black); }
   .url-field .btn { width: 100%; }
