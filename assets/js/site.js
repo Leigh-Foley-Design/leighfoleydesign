@@ -328,6 +328,8 @@
         onToggle: function (self) {
           if (!self.isActive) return;
           var n = s.getAttribute("data-step");
+          // Only switch if this step has its own image (steps without one keep the last image)
+          if (stageItems.some(function (el) { return el.getAttribute("data-step") === n; }))
           stageItems.forEach(function (el) { el.classList.toggle("is-on", el.getAttribute("data-step") === n); });
           dotsEls.forEach(function (d, i) { d.classList.toggle("is-on", String(i + 1) === n); });
           if (stepText) stepText.textContent = labels[n - 1];

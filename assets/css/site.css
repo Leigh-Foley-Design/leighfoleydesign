@@ -384,6 +384,9 @@ a.work-card:hover .circle { transform: scale(1.06); background: rgba(255,255,255
 .process-panel .stage { position: relative; width: 226px; height: 470px; }
 .process-panel .stage > * { position: absolute; inset: 0; opacity: 0; transition: opacity .4s ease; }
 .process-panel .stage > .is-on { opacity: 1; }
+/* Step 03: design canvas, wider than the phone (desktop + mobile side by side) */
+.process-panel .stage > .canvas { inset: 0 auto 0 50%; width: 480px; transform: translateX(-50%); border-radius: 18px; overflow: hidden; background: #d0d0d0; box-shadow: 0 20px 51px rgba(0,0,0,.45); }
+.process-panel .stage > .canvas img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
 .phone {
   border-radius: 33px; background: #24241f; border: 1px solid rgba(255,255,255,.14);
   box-shadow: 0 20px 51px rgba(0,0,0,.45); padding: 7.7px; overflow: hidden;
@@ -636,6 +639,7 @@ a.work-card:hover .circle { transform: scale(1.06); background: rgba(255,255,255
   .process h2 { margin-bottom: 40px; font-size: 32px; }
   .process-panel { position: static; height: auto; padding: 32px 0 24px; }
   .process-panel .stage { width: 180px; height: 375px; }
+  .process-panel .stage > .canvas { width: min(320px, calc(100vw - 72px)); height: auto; bottom: auto; top: 50%; transform: translate(-50%, -50%); aspect-ratio: 960 / 940; border-radius: 14px; }
   .steps { gap: 28px; }
   .step-head { gap: 16px; padding-bottom: 12px; }
   .step-head h3 { font-size: 20px; }
