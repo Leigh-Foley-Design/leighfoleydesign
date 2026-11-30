@@ -202,7 +202,7 @@ body.menu-open { overflow: hidden; }
 }
 .hero-left { display: flex; flex-direction: column; gap: 28px; max-width: 700px; }
 .hero-left { flex: none; }
-.hero-right { display: flex; flex-direction: column; gap: 28px; flex: 1 1 auto; min-width: 0; max-width: 696px; }
+.hero-right { display: flex; flex-direction: column; gap: 28px; flex: 0 1 424px; min-width: 0; } /* fixed width, pushed to the right margin by space-between */
 .hero-right .lede { max-width: 580px; text-wrap: balance; }
 .url-field {
   display: flex; align-items: center; justify-content: space-between; gap: 12px; max-width: 424px;
@@ -556,7 +556,7 @@ a.work-card:hover .circle { transform: scale(1.06); background: rgba(255,255,255
   .nav-menu-btn { display: inline-flex; }
   .nav-pill { gap: 16px; }
   .hero-content { flex-direction: column; align-items: stretch; }
-  .hero-right { width: 100%; }
+  .hero-right { width: 100%; flex: none; }
   .service-cards { grid-template-columns: 1fr; }
   .service-card { min-height: 0; }
   .service-card .price-box { height: 140px; margin-top: 8px; }
